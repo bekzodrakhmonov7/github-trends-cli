@@ -28,6 +28,6 @@ response = json.loads(response.content.decode('utf-8'))
 
 final_response = {}
 for item in response["items"]:
-    final_response.update({f"{item["full_name"]}": {"owner": item["owner"]["login"], "description": item["description"], "stars": item["stargazers_count"]}})
+    final_response.update({f"{item["full_name"]}": {"owner": item["owner"]["login"], "description": item["description"], "stars": item["stargazers_count"], "language": item["language"]}})
 
 print(json.dumps(final_response, indent=2))
